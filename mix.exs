@@ -19,6 +19,8 @@ defmodule Valve.MixProject do
   end
 
   defp deps do
-    []
+    [
+      {:plug, "~> 1.15", optional: true}
+    ]
   end
 end
