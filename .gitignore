@@ -1,0 +1,17 @@
+# Build artifacts
+/_build/
+/cover/
+/deps/
+/doc/
+
+# Temporary files
+erl_crash.dump
+*.ez
+*.beam
+/tmp/
+
+# Editor and language tooling
+.elixir_ls/
+.lexical/
+.idea/
+.vscode/
